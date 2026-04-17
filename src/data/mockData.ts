@@ -1,0 +1,131 @@
+export const PRAYER_TIMES = {
+    fajr: '05:54',
+    sunrise: '07:42',
+    dhuhr: '12:48',
+    asr: '15:42',
+    maghrib: '17:52',
+    isha: '19:14',
+    imsak: '05:44',
+    nextPrayer: 'Asr',
+    nextPrayerTime: '15:42',
+    countdown: '01h 23m',
+};
+
+export const WEEKLY_PRAYER_TIMES = [
+    { day: 'Thu 26 Oct', fajr: '05:55', dhuhr: '12:48', asr: '15:40', maghrib: '17:50', isha: '19:12' },
+    { day: 'Fri 27 Oct', fajr: '05:57', dhuhr: '12:48', asr: '15:39', maghrib: '17:48', isha: '19:10', isFriday: true },
+    { day: 'Sat 28 Oct', fajr: '05:59', dhuhr: '12:48', asr: '15:37', maghrib: '17:46', isha: '19:08' },
+    { day: 'Sun 29 Oct', fajr: '06:01', dhuhr: '12:48', asr: '15:36', maghrib: '17:44', isha: '19:06' },
+    { day: 'Mon 30 Oct', fajr: '06:02', dhuhr: '12:48', asr: '15:34', maghrib: '17:42', isha: '19:04' },
+];
+
+export const NEARBY_PLACES = [
+    {
+        id: '1',
+        name: 'The Halal Steakhouse',
+        category: 'Food',
+        type: 'restaurant',
+        rating: 4.8,
+        ratingCount: '1.2k',
+        distance: '0.4 mi',
+        status: 'Open Now',
+        priceLevel: '$$$',
+        isVerified: true,
+        emoji: '🥩',
+    },
+    {
+        id: '2',
+        name: 'Central London Mosque',
+        category: 'Mosque',
+        type: 'mosque',
+        distance: '1.2 mi',
+        address: "Regent's Park",
+        nextJamat: "4:45 PM",
+        emoji: '🕌',
+    },
+    {
+        id: '3',
+        name: 'Al-Baraka Grocery',
+        category: 'Grocery',
+        type: 'grocery',
+        rating: 4.5,
+        ratingCount: '320',
+        distance: '0.8 mi',
+        status: 'Open Now',
+        priceLevel: '$$',
+        isVerified: true,
+        emoji: '🛒',
+    },
+    {
+        id: '4',
+        name: 'Saffron Spice Cafe',
+        category: 'Cafe',
+        type: 'cafe',
+        rating: 4.7,
+        ratingCount: '890',
+        distance: '0.3 mi',
+        status: 'Open Now',
+        priceLevel: '$$',
+        isVerified: false,
+        emoji: '☕',
+    },
+];
+
+export const COUNTRIES = [
+    { id: 'pk', name: 'Pakistan', muslims: '212M+', flag: '🇵🇰', selected: false },
+    { id: 'uk', name: 'United Kingdom', muslims: '3.9M+', flag: '🇬🇧', selected: true },
+    { id: 'fr', name: 'France', muslims: '5.7M+', flag: '🇫🇷', selected: false },
+    { id: 'ae', name: 'UAE', muslims: '7.1M+', flag: '🇦🇪', selected: false },
+    { id: 'id', name: 'Indonesia', muslims: '231M+', flag: '🇮🇩', selected: false },
+    { id: 'tr', name: 'Turkey', muslims: '79M+', flag: '🇹🇷', selected: false },
+    { id: 'sa', name: 'Saudi Arabia', muslims: '32M+', flag: '🇸🇦', selected: false },
+    { id: 'eg', name: 'Egypt', muslims: '90M+', flag: '🇪🇬', selected: false },
+    { id: 'bd', name: 'Bangladesh', muslims: '149M+', flag: '🇧🇩', selected: false },
+    { id: 'my', name: 'Malaysia', muslims: '20M+', flag: '🇲🇾', selected: false },
+];
+
+export const EXPLORE_CATEGORIES = [
+    { id: 'food', label: 'Food', emoji: '🍽️', count: 248 },
+    { id: 'mosque', label: 'Mosque', emoji: '🕌', count: 89 },
+    { id: 'grocery', label: 'Grocery', emoji: '🛒', count: 124 },
+    { id: 'cafe', label: 'Cafe', emoji: '☕', count: 67 },
+    { id: 'pharmacy', label: 'Pharmacy', emoji: '💊', count: 35 },
+    { id: 'hotel', label: 'Hotel', emoji: '🏨', count: 42 },
+];
+
+export const RESTAURANT_DETAILS = {
+    id: '1',
+    name: 'The Halal Steakhouse',
+    tagline: 'Premium Halal Meats · Est. 2018',
+    rating: 4.8,
+    ratingCount: 1247,
+    distance: '0.4 mi',
+    status: 'Open',
+    closeTime: 'Closes 11 PM',
+    priceLevel: '$$$',
+    isVerified: true,
+    cuisine: ['Steakhouse', 'Grills', 'Fine Dining'],
+    address: '42 Halal Lane, Southwark, London SE1 7AB',
+    phone: '+44 20 7946 0958',
+    hours: 'Mon-Sun 12:00 PM - 11:00 PM',
+    menu: [
+        { name: 'Wagyu Sirloin Steak', price: '£34', desc: '300g premium halal wagyu, herb butter' },
+        { name: 'Lamb Rack', price: '£28', desc: 'French trimmed, rosemary jus, roasted veg' },
+        { name: 'Surf & Turf', price: '£42', desc: 'Fillet steak with tiger prawns' },
+    ],
+};
+
+export const MOSQUE_DETAILS = {
+    id: '2',
+    name: 'Central London Mosque',
+    subtitle: "Regent's Park · Est. 1977",
+    rating: 4.9,
+    ratingCount: 3400,
+    address: '146 Park Rd, London NW8 7RG',
+    phone: '+44 20 7724 3363',
+    capacity: '5,000',
+    facilities: ['Wudu Area', 'Sisters Section', 'Islamic Library', 'Education Centre'],
+    prayerTimes: PRAYER_TIMES,
+    nextJamat: '4:45 PM',
+    imam: 'Sheikh Abdullah Hassan',
+};
